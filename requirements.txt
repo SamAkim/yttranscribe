@@ -1,0 +1,8 @@
+streamlit
+yt-dlp
+faster-whisper
+requests
+sqlite-utils
+google-generativeai
+fastapi
+uvicorn
